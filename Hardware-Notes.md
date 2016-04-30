@@ -30,8 +30,8 @@ https://www.npmjs.com/package/blynk-library
   - Espruino
 
 **Tutorials:**
-https://www.hackster.io/vshymanskyy/blynk-javascript-in-20-minutes-3ee903
-https://www.hackster.io/vshymanskyy/raspberry-pi-node-js-blynk-app-dht11-dht22-am2302-c356a8?ref=user&ref_id=10859&offset=1
+  - https://www.hackster.io/vshymanskyy/blynk-javascript-in-20-minutes-3ee903
+  - https://www.hackster.io/vshymanskyy/raspberry-pi-node-js-blynk-app-dht11-dht22-am2302-c356a8?ref=user&ref_id=10859&offset=1
 
 ## Python (MicroPython)
   - WiPy
