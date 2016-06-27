@@ -6,14 +6,14 @@ This page is a collection of notes on different hardware, pitfalls, tutorial lin
 You have to select UNO in the Blynk App board type, not the DUE (which refers to the Arduino Due).
 
 ### Mega/UNO/Nano + ESP8266 WiFi Shield
-This connection type is very tricky to start with.
+This connection type is very tricky to start with. First of all, it's recommended to buy USB-UART TTL converter which can also supply 1A @ 3.3V. Powering ESP8266 from 3v3 pin on Arduino UNO/Nano/Mega most likely won't work.
 
-1. **Be aware of your processor speed**. The 8266 executes instructions a lot faster than the Uno/Mega, so you may need to throttle back a bit. I have a lot of widgets on my screen, and the flood of initializations was choking Blynk. I just added some 1 second  delays after every 4 widget  updates or so.
-2. **Use push updates for widgets to avoid unnecessary calls to BLYNK_READ**. I had 4 value displays that were being updated every second but the values were frequently the same. So I switched the update frequency to "push" and wrote a timer-called function to send the update only when it changed. (The documentation says no more than 10 updates per second, so make sure you respect that.) This eliminated a lot of needless messages.
-3. **Use simple, short, modular functions**. There is a lot of logic going on in my app, which I suspect was sometimes running too long and locking Blynk out. So I rewrote the code to use more modules and had them do as few things as possible. Then the next important step:
-4. **Use a lot of timer routines**. I went from 1 timer-called routine (SimpleTimer) to 5 (calling the new modules in item 3 above). Each one has a #define for how frequently it is called and they are of course staggered. This allowed me to easily tune the volume of Blynk messages to balance the message traffic out while still being responsive.
-5. There is now nothing else in _loop_() besides the calls to _Blynk.run_() and _Timer.run_().
+**ATTENTION!** When using Software Serial - you have to switch ESP8266 to baud rate 9600, using this AT command:
+```
+AT+UART_DEF=9600,8,1,0,0
+```
 
+Some useful recommendations can be found here: http://community.blynk.cc/t/solved-disconnect-cmd-skipped-etc-issues-my-advice/5362
 
 ![Schematic](http://community.blynk.cc/uploads/default/original/2X/4/49f0f6056ca7aa216244805d47274796fd26dcd8.jpg)
 
