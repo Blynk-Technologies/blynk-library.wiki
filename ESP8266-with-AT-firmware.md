@@ -1,0 +1,55 @@
+# ESP8266 with AT firmware
+
+ESP8266 WiFi module (or shield) with default AT firmware can be used to connect your hardware to Blynk.
+
+This connection type is rather tricky to start with.  
+It is suggested to try using ESP8266 as a standalone platform (Blynk can run directly on ESP8266 chip).
+
+First of all, it is recommended to buy USB-UART TTL converter which can also supply 1A @ 3.3V.  
+This will help in lots of different cases, not only for ESP8266.
+
+## Software Serial
+When using Software Serial - you have to switch ESP8266 to baud rate 9600.  
+Use your USB-UART converter to send this AT command to ESP8266:
+```
+AT+UART_DEF=9600,8,1,0,0
+```
+
+## Known possible problems:
+* Powering ESP8266 from 3v3 pin on ```Arduino UNO/Nano/Mega``` most likely won't work.
+ - Use a separate 3.3V source, that can provide up to 1A, like AMS1117.
+* Baud rate of ESP8266 should match with Arduino Serial baud rate. Or TX/RX pins could be swapped by mistake.
+ - Ensure Arduino can communicate with ESP8266 with AT commands.
+* Using ```Software Serial``` is less stable than ```Hardware Serial```.
+ - Try using boards with a dedicated hardware Serial pins, like ```Leonardo, Mega, Teensy```, etc.
+
+Some useful recommendations about writing Blynk sketches can be found here: http://community.blynk.cc/t/solved-disconnect-cmd-skipped-etc-issues-my-advice/5362
+
+![Schematic](http://community.blynk.cc/uploads/default/original/2X/4/49f0f6056ca7aa216244805d47274796fd26dcd8.jpg)
+
+Blynk was tested with following AT firmware versions:
+```
+AT version:0.22.0.0(Mar 20 2015 10:04:26)
+SDK version:1.0.0
+
+AT version:0.23.0.0(Apr 24 2015 21:11:01)
+SDK version:1.0.1
+
+AT version:0.25.0.0(Jun 12 2015 20:26:28)
+SDK version:1.1.2
+
+AT version:0.40.0.0(Aug  8 2015 14:45:58)
+SDK version:1.3.0
+Ai-Thinker Technology Co.,Ltd.
+Build:1.3.0.2 Sep 11 2015 11:48:04
+
+AT version:0.60.0.0(Feb  2 2016 18:43:31)
+SDK version:1.5.2(80914727)
+
+
+AT version:1.0.0.0(Apr 16 2016 13:02:45)
+SDK version:1.5.3(aec24ac9)
+
+AT version:1.1.0.0(May 11 2016 18:09:56)
+SDK version:1.5.4(baaeaebb)
+```
