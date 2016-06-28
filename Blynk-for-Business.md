@@ -1,5 +1,3 @@
-# Blynk for Business
-
 Blynk offers full suite of software for the Internet of Your Things.
 * Mobile App builder
 * Cloud Service
