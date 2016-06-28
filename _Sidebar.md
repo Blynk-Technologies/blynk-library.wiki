@@ -5,8 +5,7 @@
 * [USB/Serial](USB-Serial)
 * [Other hardware](Home)
 
-***
-Platforms:
+#### Platforms:
 * [Arduino IDE](404)
 * [TI Energia IDE](404)
 * [Particle](404)
