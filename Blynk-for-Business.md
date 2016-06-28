@@ -1,4 +1,4 @@
-Blynk offers full suite of software for the Internet of Your Things.
+**Blynk offers full suite of software for the Internet of Your Things.**
 * Mobile App builder
 * Cloud Service
 * Embedded Software
