@@ -3,7 +3,7 @@
 ESP8266 WiFi module (or shield) with default AT firmware can be used to connect your hardware to Blynk.
 
 This connection type is rather tricky to start with.  
-It is suggested to try using ESP8266 as a standalone platform (Blynk can run directly on ESP8266 chip).
+It is suggested to try using [ESP8266 as a standalone platform](ESP8266-standalone) (Blynk can run directly on ESP8266 chip).
 
 First of all, it is recommended to buy USB-UART TTL converter which can also supply 1A @ 3.3V.  
 This will help in lots of different cases, not only for ESP8266.
@@ -15,7 +15,7 @@ Use your USB-UART converter to send this AT command to ESP8266:
 AT+UART_DEF=9600,8,1,0,0
 ```
 
-## Known possible problems:
+## Known possible problems
 * Powering ESP8266 from 3v3 pin on ```Arduino UNO/Nano/Mega``` most likely won't work.
  - Use a separate 3.3V source, that can provide up to 1A, like AMS1117.
 * Baud rate of ESP8266 should match with Arduino Serial baud rate. Or TX/RX pins could be swapped by mistake.
@@ -45,7 +45,6 @@ Build:1.3.0.2 Sep 11 2015 11:48:04
 
 AT version:0.60.0.0(Feb  2 2016 18:43:31)
 SDK version:1.5.2(80914727)
-
 
 AT version:1.0.0.0(Apr 16 2016 13:02:45)
 SDK version:1.5.3(aec24ac9)
