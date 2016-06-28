@@ -24,12 +24,12 @@
 	node full_path_to_your_script.js <YourAuthToken> 
 	```
 
-Additional materials:
+### Additional materials:
 
 - [Instructables: Blynk on Javascript for Raspberry Pi, Intel Edison and others](http://www.instructables.com/id/Blynk-JavaScript-in-20-minutes-Raspberry-Pi-Edison)
 - [Instructables: Use DHT11/DHT12 sensors with Raspberry Pi and Blynk](http://www.instructables.com/id/Raspberry-Pi-Nodejs-Blynk-App-DHT11DHT22AM2302/?ALLSTEPS)
 
-For C++ (WiringPi-based) installation:
+For C++ (Wiring-Pi based) installation:
 
 - [Blynk Community Topic: How-To Raspberry Pi](http://community.blynk.cc/t/howto-for-raspberry-pi/332)
 - [Video tutorial - Setting up Blynk and Raspberry Pi](https://www.youtube.com/watch?v=iSG_8g6KyGE)
