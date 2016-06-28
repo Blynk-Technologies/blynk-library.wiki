@@ -1,5 +1,3 @@
-# ESP8266 standalone
-
 ESP8266-based boards, like ```NodeMCU, Huzzah, WeMos D1, Seeed Wio Link, ...``` can run Blynk directly on the chip, using this board support package: https://github.com/esp8266/Arduino
 
 ## Tutorials
