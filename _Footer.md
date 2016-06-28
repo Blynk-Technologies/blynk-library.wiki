@@ -1,1 +1,1 @@
-[Blynk for Business](Blynk-for-Business) | [Blynk community](http://community.blynk.cc) | [App Store](https://itunes.apple.com/us/app/blynk-control-arduino-raspberry/id808760481?ls=1&mt=8) | [Google Play](https://play.google.com/store/apps/details?id=cc.blynk)
+[Blynk for Business](Blynk-for-Business) | [Blynk Community](http://community.blynk.cc) | [App Store](https://itunes.apple.com/us/app/blynk-control-arduino-raspberry/id808760481?ls=1&mt=8) | [Google Play](https://play.google.com/store/apps/details?id=cc.blynk)
