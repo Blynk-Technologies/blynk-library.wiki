@@ -1,5 +1,3 @@
-# ESP8266 with AT firmware
-
 ESP8266 WiFi module (or shield) with default AT firmware can be used to connect your hardware to Blynk.
 
 This connection type is rather tricky to start with. You can try using [ESP8266 as a standalone platform](ESP8266-standalone) - Blynk can run directly on ESP8266 chip.
