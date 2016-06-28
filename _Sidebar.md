@@ -4,6 +4,8 @@
 * [ESP8266 with AT firmware](ESP8266-with-AT-firmware)
 * [Bluetooth 4.0 LE](Bluetooth-Low-Energy)
 * [USB/Serial](USB-Serial)
+* [TI Energia](TI-Energia)
+* [ARM mbed](ARM-mbed)
 * [Other hardware](Home)
 
 [Blynk for Business](Blynk-for-Business)  
