@@ -1,7 +1,9 @@
-**Blynk offers full suite of software for the Internet of Your Things.**
+**Blynk offers full suite of services for the Internet of Your Things.**
 * Mobile App builder
 * Cloud Service
 * Embedded Software
+* Consulting
+* Research and Development
 
 ![1](https://github.com/blynkkk/blynk-library/raw/master/extras/docs/images/blynk-iot.png)
 
