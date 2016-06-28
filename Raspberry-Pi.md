@@ -2,7 +2,7 @@
 2. Follow the [tutorial to install Node.js](https://learn.adafruit.com/node-embedded-development/installing-node-dot-js)
 3. Download and build Blynk JS library using npm:
 
-	```
+	```sh
 	sudo apt-get update && sudo apt-get upgrade
 	sudo apt-get install build-essential
 	sudo npm install -g npm
@@ -12,7 +12,7 @@
 
 4. Run Blynk test script (put your auth token):
 
-	```
+	```sh
 	blynk.js 715f8cafe95f4a91bae319d0376caa8e
 	```
 	
@@ -20,7 +20,7 @@
 
 6. To enable Blynk auto restart for Pi, find ```/etc/rc.local``` file and add there:
 
-	```
+	```sh
 	node full_path_to_your_script.js <YourAuthToken> 
 	```
 
