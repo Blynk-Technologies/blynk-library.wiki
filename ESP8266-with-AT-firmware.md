@@ -11,6 +11,11 @@ Use your USB-UART converter to send this AT command to ESP8266:
 ```
 AT+UART_DEF=9600,8,1,0,0
 ```
+or, for some versions:
+```
+AT+CIOBAUD=9600
+```
+It should reply ```OK```.
 
 ## Known possible problems
 * Powering ESP8266 from 3v3 pin on ```Arduino UNO/Nano/Mega``` most likely won't work.
