@@ -5,7 +5,7 @@
 * Consulting
 * Research and Development
 
-![1](https://github.com/blynkkk/blynk-library/raw/master/extras/docs/images/blynk-iot.png)
+![Blynk structure](https://github.com/blynkkk/blynk-library/raw/master/extras/docs/images/blynk-iot.png)
 
 You can contact us directly: [iot@blynk.cc](mailto:iot@blynk.cc)
 
