@@ -9,7 +9,7 @@
 * [Arduino IDE](404)
 * [TI Energia IDE](404)
 * [Particle](404)
-* [Platformio](http://platformio.org/lib/show/415/Blynk)
+* [PlatformIO](http://platformio.org/lib/show/415/Blynk)
 * [ARM mbed](https://developer.mbed.org/users/vshymanskyy/code/Blynk/)
 * [JavaScript](https://www.npmjs.com/package/blynk-library)
 * [Espruino](404)
