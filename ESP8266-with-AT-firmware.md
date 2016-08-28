@@ -18,12 +18,16 @@ AT+CIOBAUD=9600
 It should reply ```OK```.
 
 ## Known possible problems
+* Failing to read the comments in the sketch and amending it accordingly for the specific hardware.
 * Powering ESP8266 from 3v3 pin on ```Arduino UNO/Nano/Mega``` most likely won't work.
  - Use a separate 3.3V source, that can provide up to 1A, like AMS1117.
 * Baud rate of ESP8266 should match with Arduino Serial baud rate. Or TX/RX pins could be swapped by mistake.
  - Ensure Arduino can communicate with ESP8266 with AT commands.
 * Using ```Software Serial``` is less stable than ```Hardware Serial```.
  - Try using boards with a dedicated hardware Serial pins, like ```Leonardo, Mega, Teensy```, etc.
+* Trying to run a sketch with Serial Monitor open in shield mode.
+* Weak WiFi signal.
+* Poor circuit construction.
 
 Some useful recommendations about writing Blynk sketches can be found here: http://community.blynk.cc/t/solved-disconnect-cmd-skipped-etc-issues-my-advice/5362
 
