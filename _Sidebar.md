@@ -16,6 +16,6 @@
 * [MicroPython](https://micropython.org/resources/docs/en/latest/wipy/wipy/tutorial/blynk.html)
 * [Lua](https://github.com/blezek/blynk-esp)
 
-[Blynk for Business](Blynk-for-Business)  
+[Blynk for Business](http://www.blynk.io)  
 [Blynk Community](http://community.blynk.cc)  
 [Documentation](http://docs.blynk.cc/#blynk-firmware)
