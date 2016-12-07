@@ -16,8 +16,10 @@ For ESP8266, it will be needed for initial configuration and testing, AT firmwar
 
 1. Check that your ESP8266 module is powered correctly and turned on
 2. Ensure a stable serial connection to ESP8266
-3. Use your USB-UART TTL converter, or [this sketch](https://github.com/blynkkk/blynk-library/blob/master/tests/SerialXconnect/SerialXconnect.ino) to access AT command console
+3. Use your USB-UART TTL converter, or [this sketch](tests/SerialXconnect/SerialXconnect.ino) to access AT command console
 4. Update your ESP to the latest firmware, if needed (AT v1.1.0.0 is recommended)
+5. Remember which Software Serial pins (or Hardware Serial#) and baud rate work for your module.
+6. Use **Blynk -> Boards_WiFi -> [ESP8266_Shield](examples/Boards_WiFi/ESP8266_Shield/ESP8266_Shield.ino)** example with the same Serial configuration.
 
 ## Software Serial
 When using Software Serial - you have to switch ESP8266 to baud rate 9600.  
