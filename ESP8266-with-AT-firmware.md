@@ -49,6 +49,7 @@ Some useful recommendations about writing Blynk sketches can be found here: http
 
 
 Blynk was tested with following AT firmware versions:
+**WARNING:** While it seems to work with all of these versions, we observed that the 1.1.0.0 version works the best.
 ```
 AT version:0.22.0.0(Mar 20 2015 10:04:26)
 SDK version:1.0.0
@@ -73,5 +74,3 @@ SDK version:1.5.3(aec24ac9)
 AT version:1.1.0.0(May 11 2016 18:09:56)
 SDK version:1.5.4(baaeaebb)
 ```
-
-While it seems to work with all of these versions, we observed that the last on
