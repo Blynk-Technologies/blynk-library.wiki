@@ -1,13 +1,27 @@
 ESP8266 WiFi module (or shield) with default AT firmware can be used to connect your hardware to Blynk.
 
-This connection type is rather tricky to start with. You can try using [ESP8266 as a standalone platform](ESP8266-standalone) - Blynk can run directly on ESP8266 chip.
+## ESP8266 Shields
+These come in different shapes and colors, but basically you can use simple ESP01 module like this:  
+![Schematic](http://community.blynk.cc/uploads/default/original/2X/4/49f0f6056ca7aa216244805d47274796fd26dcd8.jpg)
 
-First of all, it is recommended to buy USB-UART TTL converter which can also supply 1A @ 3.3V.  
-This will help in lots of different cases, not only for ESP8266.
+If you have an Arduino Shield with ESP8266 (like doit.com ESP13 Shield), you don't need to do this wiring - that is already done for you!
+
+**WARINING:** This connection type is rather tricky to start with. You can try [ESP8266 as a standalone platform](ESP8266-standalone) - Blynk can run directly on ESP8266 chip.
+
+First of all, it is recommended to buy a USB-UART TTL converter, capable to supply 1A @ 3.3V.  
+This will help you in lots of different cases, not only for ESP8266.
+For ESP8266, it will be needed for initial configuration and testing, AT firmware upgrade, etc.
+
+## Basic steps
+
+1. Check that your ESP8266 module is powered correctly and turned on
+2. Ensure a stable serial connection to ESP8266
+3. Use your USB-UART TTL converter, or [this sketch](https://github.com/blynkkk/blynk-library/blob/master/tests/SerialXconnect/SerialXconnect.ino) to access AT command console
+4. Update your ESP to the latest firmware, if needed (AT v1.1.0.0 is recommended)
 
 ## Software Serial
 When using Software Serial - you have to switch ESP8266 to baud rate 9600.  
-Use your USB-UART converter to send this AT command to ESP8266:
+Send this AT command to ESP8266:
 ```
 AT+UART_DEF=9600,8,1,0,0
 ```
@@ -31,7 +45,6 @@ It should reply ```OK```.
 
 Some useful recommendations about writing Blynk sketches can be found here: http://community.blynk.cc/t/solved-disconnect-cmd-skipped-etc-issues-my-advice/5362
 
-![Schematic](http://community.blynk.cc/uploads/default/original/2X/4/49f0f6056ca7aa216244805d47274796fd26dcd8.jpg)
 
 Blynk was tested with following AT firmware versions:
 ```
@@ -58,3 +71,5 @@ SDK version:1.5.3(aec24ac9)
 AT version:1.1.0.0(May 11 2016 18:09:56)
 SDK version:1.5.4(baaeaebb)
 ```
+
+While it seems to work with all of these versions, we observed that the last on
