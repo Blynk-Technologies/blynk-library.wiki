@@ -1,3 +1,6 @@
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/b4/Raspberry_Pi_3_Model_B.png" width="400px" />
+
+## Getting Started
 1. Connect your Raspberry Pi to the Internet and open it's console.
 2. Install Node.js on your Raspberry Pi.  
    Add repositories:
