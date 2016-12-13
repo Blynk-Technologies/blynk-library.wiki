@@ -3,9 +3,6 @@ This page is a collection of notes on different hardware, pitfalls, tutorial lin
 ## Arduino Duemilanove
 You have to select UNO in the Blynk App board type, not the DUE (which refers to the Arduino Due).
 
-## Particle Electron
-Blynk can consume quite a lot of data! Use carefully not no overpay for the data plan.
-
 ## JavaScript (Node.js, Espruino)
 
 https://www.npmjs.com/package/blynk-library
