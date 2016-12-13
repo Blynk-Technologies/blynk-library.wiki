@@ -9,13 +9,13 @@
   * [Electron](Particle-Electron)
 
 #### Platforms:
-* [Arduino IDE](404)
-* [TI Energia IDE](404)
-* [Particle](404)
+* [Arduino IDE](https://github.com/blynkkk/blynk-library/)
+* [TI Energia IDE](https://github.com/blynkkk/blynk-library/)
+* [Particle](https://github.com/vshymanskyy/blynk-library-spark/)
 * [PlatformIO](http://platformio.org/lib/show/415/Blynk)
 * [ARM mbed](https://developer.mbed.org/users/vshymanskyy/code/Blynk/)
-* [JavaScript](https://www.npmjs.com/package/blynk-library)
-* [Espruino](404)
+* [JavaScript](https://www.npmjs.com/package/blynk-library/)
+* [Espruino](https://www.npmjs.com/package/blynk-library/)
 * [MicroPython](https://micropython.org/resources/docs/en/latest/wipy/wipy/tutorial/blynk.html)
 * [Lua](https://github.com/blezek/blynk-esp)
 
