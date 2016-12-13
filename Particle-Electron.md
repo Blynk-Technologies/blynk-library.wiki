@@ -1,0 +1,18 @@
+<img src="http://www.themakersworkbench.com/sites/default/files/electron-036804d1.jpg" width="400px"/>
+
+## Getting Started
+To start with Particle Electron, please refer to [this example](https://github.com/vshymanskyy/blynk-library-spark/blob/master/firmware/examples/02_Particle_Electon/02_Particle_Electon.ino).
+
+## Pitfalls
+There were reports that some versions of Electron Core firmware failed to work with Blynk. Versions ```0.6.0``` or ```0.5.3``` are confirmed to work fine.
+
+## Attention!
+Blynk can consume quite a lot of data! Use carefully not no overpay for the data plan.  
+Each call to ```virtualWrite()```, or ```setProperty()```, and most widget API calls will consume some data.
+Also, Blynk sends "heartbeat" messages with a fixed interval (defaults to 10 seconds), to keep the network connection alive. Each heartbeat uses ~90 bytes of data.
+You can modify this interval, putting this line on the top of your sketch (before including Blynk headers):
+```cpp
+// Set Blynk hertbeat interval (in seconds)
+#define BLYNK_HEARTBEAT 60
+```
+Please choose the one that works best for you.
