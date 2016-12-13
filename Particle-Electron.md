@@ -4,11 +4,12 @@
 To start with Particle Electron, please refer to [this example](https://github.com/vshymanskyy/blynk-library-spark/blob/master/firmware/examples/02_Particle_Electon/02_Particle_Electon.ino).
 
 ## Pitfalls
-* If you see the "Device Offline" or "Invalid Auth Token" messages, please check this part of the example:
+* If you see the ```Device Offline``` or ```Invalid Auth Token``` messages, please check this part of the example:
 ```cpp
 // Run command "ping blynk-cloud.com", and set Blynk IP to the shown address
 #define BLYNK_IP IPAddress(45,55,130,102)
 ```
+Note, that this is a temporary measure.
 * There were reports that some versions of Electron Core firmware failed to work with Blynk. Versions ```0.6.0``` or ```0.5.3``` are confirmed to work fine.
 
 ## Attention!
