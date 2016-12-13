@@ -1,7 +1,7 @@
 * [Raspberry Pi](Raspberry-Pi)
 * ESP8266
   * [Standalone](ESP8266-standalone)
-  * [Module/Shield (AT firmware)](ESP8266-with-AT-firmware)
+  * [Module/Shield](ESP8266-with-AT-firmware)
 * [Bluetooth 4.0 LE](404)
 * [USB/Serial](USB-Serial)
 * [Other hardware](Home)
