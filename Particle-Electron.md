@@ -3,6 +3,8 @@
 ## Getting Started
 To start with Particle Electron, please refer to [this example](https://github.com/vshymanskyy/blynk-library-spark/blob/master/firmware/examples/02_Particle_Electon/02_Particle_Electon.ino).
 
+It is recommended to use ```SparkCorePolledTimer``` library to make periodic actions (similar to ```SimpleTimer``` on Arduino).
+
 ## Pitfalls
 * If you see the ```Device Offline``` or ```Invalid Auth Token``` messages, please check this part of the example:
 ```cpp
