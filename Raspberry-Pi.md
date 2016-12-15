@@ -28,12 +28,14 @@
 4. Run Blynk test script (put your auth token):
 
 	```sh
-	blynk.js 715f8cafe95f4a91bae319d0376caa8e
+	blynk-client.js 715f************************aa8e
 	```
-	
+
 5. You can write our own script based on [examples](https://github.com/vshymanskyy/blynk-library-js/tree/master/examples)
 
-6. To enable Blynk auto restart for Pi, find ```/etc/rc.local``` file and add there:
+### Autostart
+
+To enable Blynk autostart for Pi, find ```/etc/rc.local``` file and add there:
 
 	```sh
 	node full_path_to_your_script.js <YourAuthToken> 
