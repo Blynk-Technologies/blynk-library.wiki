@@ -12,7 +12,7 @@ First of all, it is recommended to buy a USB-UART TTL converter, capable to supp
 This will help you in lots of different cases, not only for ESP8266.
 For ESP8266, it will be needed for initial configuration and testing, AT firmware upgrade, etc.
 
-## Basic steps
+## Getting Started
 
 1. Check that your ESP8266 module is powered correctly and turned on
 2. Ensure a stable serial connection to ESP8266
