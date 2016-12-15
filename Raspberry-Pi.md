@@ -33,7 +33,7 @@
 
 5. You can write our own script based on [examples](https://github.com/vshymanskyy/blynk-library-js/tree/master/examples)
 
-### Autostart
+## Autostart
 
 To enable Blynk autostart for Pi, find ```/etc/rc.local``` file and add there:
 
@@ -41,12 +41,33 @@ To enable Blynk autostart for Pi, find ```/etc/rc.local``` file and add there:
 	node full_path_to_your_script.js <YourAuthToken> 
 	```
 
-### Additional materials:
+## Hints
+
+### Autostart manager
+
+For easier autostart management, use [node-autostart](https://www.npmjs.com/package/node-autostart)
+
+```sh
+sudo npm install -g node-autostart
+```
+
+### Run forever
+
+```sh
+npm install -g forever
+```
+
+### PiBakery
+
+[PiBakery](http://www.pibakery.org/) allows you to pre-configure Raspberry Pi, while creating SD Card.
+<img src="http://www.pibakery.org/img/blocks-on-workspace.png" width="400px" />
+
+## Additional materials:
 
 - [Instructables: Blynk on Javascript for Raspberry Pi, Intel Edison and others](http://www.instructables.com/id/Blynk-JavaScript-in-20-minutes-Raspberry-Pi-Edison)
 - [Instructables: Use DHT11/DHT12 sensors with Raspberry Pi and Blynk](http://www.instructables.com/id/Raspberry-Pi-Nodejs-Blynk-App-DHT11DHT22AM2302/?ALLSTEPS)
 
-For C++ (Wiring-Pi based, experts only!) installation:
+## C++ installation (Wiring-Pi based, experts only!)
 
 - [Blynk Community Topic: How-To Raspberry Pi](http://community.blynk.cc/t/howto-for-raspberry-pi/332)
 - [Video tutorial - Setting up Blynk and Raspberry Pi](https://www.youtube.com/watch?v=iSG_8g6KyGE)
