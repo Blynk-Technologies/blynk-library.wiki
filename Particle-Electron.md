@@ -5,7 +5,7 @@ To start with Particle Electron, please refer to [this example](https://github.c
 
 It is recommended to use ```SparkCorePolledTimer``` library to make periodic actions (similar to ```SimpleTimer``` on Arduino).
 
-## Pitfalls
+## Troubleshooting
 * If you see the ```Device Offline``` or ```Invalid Auth Token``` messages, please check this part of the example:
 ```cpp
 // Run command "ping blynk-cloud.com", and set Blynk IP to the shown address
