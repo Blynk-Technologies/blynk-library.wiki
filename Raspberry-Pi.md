@@ -38,7 +38,7 @@
 To enable Blynk autostart for Pi, find ```/etc/rc.local``` file and add there:
 
 	```sh
-	node full_path_to_your_script.js <YourAuthToken> 
+	node full_path_to_your_script.js <YourAuthToken> &
 	```
 
 ## Hints
