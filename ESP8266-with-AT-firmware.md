@@ -34,7 +34,7 @@ AT+CIOBAUD=9600
 ```
 It should reply ```OK```.
 
-## Known possible problems
+## Troubleshooting
 * Failing to read the comments in the sketch and amending it accordingly for the specific hardware.
 * Powering ESP8266 from 3v3 pin on ```Arduino UNO/Nano/Mega``` most likely won't work.
  - Use a separate 3.3V source, that can provide up to 1A, like AMS1117.
