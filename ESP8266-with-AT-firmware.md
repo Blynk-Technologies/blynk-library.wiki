@@ -22,7 +22,7 @@ For ESP8266, it will be needed for initial configuration and testing, AT firmwar
 6. Use **Blynk -> Boards_WiFi -> [ESP8266_Shield](examples/Boards_WiFi/ESP8266_Shield/ESP8266_Shield.ino)** example with the same Serial configuration.
 7. In Blynk App, select the Board type of your main board, to which ESP8266 is connected (Uno, Mega, etc)
 
-## Software Serial
+### Software Serial
 When using Software Serial - you have to switch ESP8266 to baud rate 9600.  
 Send this AT command to ESP8266:
 ```
