@@ -1,11 +1,13 @@
 If you don't have any shield and your hardware doesn't have any connectivity, you can still use Blynk – directly over USB.
 
+<img src="https://images.indiegogo.com/file_attachments/968299/files/20141029063841-plug.png?1414589921" width=400>
+
 1. Optional, but recommended.  
    Connect additional USB-Serial adapter to your device to see the debug prints.
 
 1. Open [Arduino Serial USB example](https://github.com/blynkkk/blynk-library/blob/master/examples/Boards_USB_Serial/Arduino_Serial_USB/Arduino_Serial_USB.ino) and change [Auth Token](http://docs.blynk.cc/#getting-started-getting-started-with-application-4-auth-token)
 
-2. Run the ```blynk-ser``` script, located in ```scripts``` folder:
+1. Run the ```blynk-ser``` script, located in ```scripts``` folder:
 
  - Windows: ```My Documents\Arduino\libraries\Blynk\scripts```
  - Mac: ```~/Documents/Arduino/libraries/Blynk/scripts```
