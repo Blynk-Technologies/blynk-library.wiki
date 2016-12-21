@@ -60,6 +60,7 @@ npm install -g forever
 ### PiBakery
 
 [PiBakery](http://www.pibakery.org/) allows you to pre-configure Raspberry Pi, while creating SD Card.
+
 <img src="http://www.pibakery.org/img/blocks-on-workspace.png" width="400px" />
 
 ## Additional materials:
