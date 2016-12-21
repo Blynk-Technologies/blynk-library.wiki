@@ -2,7 +2,7 @@
 * ESP8266
   * [Standalone](ESP8266-standalone)
   * [Module/Shield](ESP8266-with-AT-firmware)
-* [Bluetooth 4.0 LE](404)
+* [Bluetooth, BLE](Bluetooth)
 * [USB/Serial](USB-Serial)
 * [Other hardware](Home)
 * Particle
