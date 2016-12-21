@@ -2,6 +2,8 @@ If you don't have any shield and your hardware doesn't have any connectivity, yo
 
 <img src="https://images.indiegogo.com/file_attachments/968299/files/20141029063841-plug.png?1414589921" width=400>
 
+## Getting Started
+
 1. Optional, but recommended.  
    Connect additional USB-Serial adapter to your device to see the debug prints.
 
