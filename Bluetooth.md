@@ -2,8 +2,8 @@
 
 <img src="http://mikrocontroller-praxis.de/media/images/popup/hm-10b.jpg" width=300 />
 
-Bluetooth 4.0 Low-Energy (Smart) is supported on both iOS and Android.  
-Bluetooth 2.0 Serial Port Profile is supported only on Android.
+Bluetooth 4.0 Low-Energy (Smart) modules are supported on both iOS and Android.  
+Bluetooth 2.0 Serial Port Profile modules are supported only on Android.
 
 ## Getting started
 
