@@ -1,0 +1,1 @@
+## Bluetooth 2.0 SPP vs Bluetooth 4.0 Low-Energy (Smart)
