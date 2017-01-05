@@ -12,7 +12,7 @@ It is recommended to use ```SparkCorePolledTimer``` library to make periodic act
 #define BLYNK_IP IPAddress(45,55,130,102)
 ```
 Note, that this is a temporary measure.
-* There were reports that some versions of Electron Core firmware failed to work with Blynk. Versions ```0.6.0``` or ```0.5.3``` are confirmed to work fine.
+* There were reports that some versions of Electron firmware failed to work with Blynk. Version ```0.6.0``` is recommended, and ```0.5.3``` is confirmed to work fine.
 
 ## Attention!
 Blynk can consume quite a lot of data! Use carefully not no overpay for the data plan.  
