@@ -1,38 +1,5 @@
 <img src="https://upload.wikimedia.org/wikipedia/commons/b/b4/Raspberry_Pi_3_Model_B.png" width="400px" />
 
-## Getting Started
-1. Connect your Raspberry Pi to the Internet and open it's console.
-2. Install Node.js on your Raspberry Pi.  
-   Add repositories:
-
-	```sh
-	curl -sL https://deb.nodesource.com/setup_6.x | sudo -E bash -
-	```
-
-   Install it:
-
-	```sh
-	sudo apt-get update && sudo apt-get upgrade
-	sudo apt-get install -y nodejs
-	```
-
-3. Download and build Blynk JS library using npm:
-
-	```sh
-	sudo apt-get install build-essential
-	sudo npm install -g npm
-	sudo npm install -g onoff
-	sudo npm install -g blynk-library
-	```
-
-4. Run Blynk test script (put your auth token):
-
-	```sh
-	blynk-client.js 715f************************aa8e
-	```
-
-5. You can write our own script based on [examples](https://github.com/vshymanskyy/blynk-library-js/tree/master/examples)
-
 ## Autostart
 
 To enable Blynk autostart for Pi, find ```/etc/rc.local``` file and add there:
