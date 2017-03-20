@@ -1,5 +1,11 @@
 <img src="https://upload.wikimedia.org/wikipedia/commons/b/b4/Raspberry_Pi_3_Model_B.png" width="400px" />
 
+
+moved to http://help.blynk.cc/hardware-and-libraries/node-js/how-to-install-nodejs-library-on-linux
+
+
+
+
 ## Autostart
 
 To enable Blynk autostart for Pi, find ```/etc/rc.local``` file and add there:
