@@ -1,1 +1,0 @@
-moved to http://help.blynk.cc/hardware-and-libraries/usb-serial
