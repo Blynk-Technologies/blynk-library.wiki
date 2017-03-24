@@ -1,1 +1,0 @@
-moved to http://help.blynk.cc/hardware-and-libraries/bluetooth-20-spp-40-le
